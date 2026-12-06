@@ -7,9 +7,9 @@ require __DIR__ . '/includes/header.php';
 ?>
 <section class="container hero" id="top">
   <div class="hero-text">
-    <p class="eyebrow">Digital projectmanager</p>
-    <h1 class="hero-title">Ik breng structuur in digitale projecten. Van briefing tot livegang.</h1>
-    <p class="lead">Meer dan 15 jaar ervaring tussen business, IT, UX en marketing. Ik hou van projecten waar veel mensen en systemen samenkomen, en zorg dat ze effectief live gaan.</p>
+    <p class="eyebrow">Digital delivery &amp; transformatie</p>
+    <h1 class="hero-title">Ik werk op het kruispunt van business, technologie en mensen.</h1>
+    <p class="lead">15+ jaar ervaring in digital delivery. Ik zet complexe ideeën om in gestructureerde, werkbare oplossingen, en zorg dat teams met vertrouwen vooruit kunnen.</p>
     <div class="buttons">
       <a class="btn btn-dark" href="#aanpak">Bekijk mijn aanpak</a>
       <a class="btn btn-outline" href="contact.php">Neem contact op</a>
@@ -62,7 +62,7 @@ require __DIR__ . '/includes/header.php';
     <div class="grid grid-4">
       <?php
       $beloftes = [
-          ['Rust en structuur', 'Ook als het project onder druk staat.'],
+          ['Structuur, ook onder druk', 'Duidelijke prioriteiten en afspraken, ook als de deadline nadert.'],
           ['Directe communicatie', 'Is iets niet haalbaar, dan hoor je dat vroeg, met opties erbij.'],
           ['Brug tussen business en techniek', 'Zodat beide kanten elkaar begrijpen.'],
           ['Eigenaarschap', 'Ik neem verantwoordelijkheid voor het resultaat, niet alleen voor de opvolging.'],
