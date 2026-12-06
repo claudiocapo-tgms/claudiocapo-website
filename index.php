@@ -11,7 +11,7 @@ require __DIR__ . '/includes/header.php';
     <div class="hero-text">
       <p class="eyebrow reveal" style="--d: .05s">Digital delivery &amp; transformatie</p>
       <h1 class="hero-title reveal" style="--d: .15s">Op het <span class="grad-text">kruispunt</span> van business, technologie en mensen.</h1>
-      <p class="lead reveal" style="--d: .3s">15+ jaar ervaring in digital delivery. Ik zet complexe ideeën om in gestructureerde, werkbare oplossingen, en zorg dat teams met vertrouwen vooruit kunnen.</p>
+      <p class="lead reveal" style="--d: .3s">15+ jaar ervaring in digital delivery. Complexe ideeën zet ik om in gestructureerde, werkbare oplossingen, en ik zorg dat teams met vertrouwen vooruit kunnen.</p>
       <div class="buttons reveal" style="--d: .45s">
         <a class="btn btn-dark" href="#aanpak">Bekijk mijn aanpak</a>
         <a class="btn btn-outline" href="contact.php">Neem contact op</a>
@@ -34,12 +34,12 @@ require __DIR__ . '/includes/header.php';
       <article class="card card-lg card-on-card">
         <p class="eyebrow">Kleinere organisaties</p>
         <h3>Iemand die het project trekt</h3>
-        <p class="body">In een KMO is er vaak niemand die digitale projecten van begin tot einde trekt. Ik breng structuur: scope, planning en budget helder, partners en leveranciers aangestuurd, beslissingen genomen. Ik ken de technische kant goed genoeg om voorstellen van developers en leveranciers te challengen, en de marketingkant om te bewaken dat het resultaat ook iets oplevert.</p>
+        <p class="body">In een KMO is er vaak niemand die digitale projecten van begin tot einde trekt. Structuur is wat ik breng: scope, planning en budget helder, partners en leveranciers aangestuurd, beslissingen genomen. De technische kant ken ik goed genoeg om voorstellen van developers en leveranciers te challengen, en de marketingkant om te bewaken dat het resultaat ook iets oplevert.</p>
       </article>
       <article class="card card-lg card-on-card">
         <p class="eyebrow">Grotere organisaties</p>
         <h3>Overzicht tussen business en IT</h3>
-        <p class="body">In grotere organisaties zit de complexiteit in de mensen tussen business, IT, UX en externe partners. Ik leidde platformen en trajecten zoals een Drupal-contentplatform, marketing automation-flows en customer journeys over kanalen heen. Ik werk met Agile, Scrum en Prince2, en kies de methode die bij het project past.</p>
+        <p class="body">In grotere organisaties zit de complexiteit in de mensen tussen business, IT, UX en externe partners. Platformen en trajecten zoals een Drupal-contentplatform, marketing automation-flows en customer journeys over kanalen heen: die leidde ik. Agile, Scrum en Prince2 zijn mijn gereedschap, en ik kies de methode die bij het project past.</p>
       </article>
     </div>
     <div class="clients">
@@ -55,7 +55,7 @@ require __DIR__ . '/includes/header.php';
   <div class="split-main">
     <p class="eyebrow">Het AI-verhaal</p>
     <h2 class="section-title">AI vervangt geen projectleider. Het maakt er wel een betere van.</h2>
-    <p class="body">Ik gebruik AI dagelijks om offertes op te bouwen, briefings en scope te challengen en sneller tot een eerste versie te komen. Daarnaast bouwen we proofs of concept met Claude Code. Wat ik daarbij geleerd heb, geef ik door in een eigen cursus.</p>
+    <p class="body">AI gebruik ik dagelijks om offertes op te bouwen, briefings en scope te challengen en sneller tot een eerste versie te komen. Daarnaast bouwen we proofs of concept met Claude Code. Wat ik daarbij geleerd heb, geef ik door in een eigen cursus.</p>
   </div>
   <div class="split-side course-teaser">
     <p class="eyebrow">Cursussen voor teams</p>
