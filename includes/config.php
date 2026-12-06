@@ -8,5 +8,10 @@ return [
     'linkedin'      => 'https://www.linkedin.com/in/claudiocapo/',
     'spotify'       => 'https://open.spotify.com/show/5AX1ficyWvAwgIxbdZ9hR7',
     'playbook'      => 'https://claudiocapo.gumroad.com/l/the-system-playbook',
+    'playlists'     => [
+        'Tanzgemeinschaft Records' => 'https://open.spotify.com/playlist/484JLry1pM69rtroYlVxem',
+        'Under The Trees'          => 'https://open.spotify.com/playlist/2JBt1phquNs5mqd6o4E31z',
+        'Warn The Neighbours'      => 'https://open.spotify.com/playlist/3D3vcFfWa05TlLHHu25nR3',
+    ],
     'wild_liqueurs' => 'https://claudiocapo.gumroad.com/l/wild-liqueurs',
 ];
