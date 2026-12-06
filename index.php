@@ -1,0 +1,90 @@
+<?php
+require __DIR__ . '/includes/bootstrap.php';
+$page = 'home';
+$title = 'Claudio Capodifoglia, digital projectmanager';
+$description = 'Digital projectmanager met meer dan 15 jaar ervaring tussen business, IT, UX en marketing. Structuur in digitale projecten, van briefing tot livegang.';
+require __DIR__ . '/includes/header.php';
+?>
+<section class="container hero" id="top">
+  <div class="hero-text">
+    <p class="eyebrow">Digital projectmanager</p>
+    <h1 class="hero-title">Ik breng structuur in digitale projecten. Van briefing tot livegang.</h1>
+    <p class="lead">Meer dan 15 jaar ervaring tussen business, IT, UX en marketing. Ik hou van projecten waar veel mensen en systemen samenkomen, en zorg dat ze effectief live gaan.</p>
+    <div class="buttons">
+      <a class="btn btn-dark" href="#aanpak">Bekijk mijn aanpak</a>
+      <a class="btn btn-outline" href="contact.php">Neem contact op</a>
+    </div>
+  </div>
+  <img class="portrait-round" src="assets/img/claudio.jpg" alt="Portret van Claudio Capodifoglia" width="240" height="240">
+</section>
+
+<section class="band" id="aanpak">
+  <div class="container section stack-lg">
+    <h2 class="section-title">Waar ik het verschil maak</h2>
+    <div class="grid grid-2">
+      <article class="card card-lg card-on-card">
+        <p class="eyebrow">Kleinere organisaties</p>
+        <h3>Iemand die het project trekt</h3>
+        <p class="body">In een KMO is er vaak niemand die digitale projecten van begin tot einde trekt. Ik breng structuur: scope, planning en budget helder, partners en leveranciers aangestuurd, beslissingen genomen. Ik ken de technische kant goed genoeg om voorstellen van developers en leveranciers te challengen, en de marketingkant om te bewaken dat het resultaat ook iets oplevert.</p>
+      </article>
+      <article class="card card-lg card-on-card">
+        <p class="eyebrow">Grotere organisaties</p>
+        <h3>Overzicht tussen business en IT</h3>
+        <p class="body">In grotere organisaties zit de complexiteit in de mensen tussen business, IT, UX en externe partners. Ik leidde platformen en trajecten zoals een Drupal-contentplatform, marketing automation-flows en customer journeys over kanalen heen. Ik werk met Agile, Scrum en Prince2, en kies de methode die bij het project past.</p>
+      </article>
+    </div>
+    <div class="clients">
+      <p class="label">Projecten voor onder meer</p>
+      <ul class="client-list">
+        <li>Telenet</li><li>Daikin</li><li>Bridgestone</li><li>Atlas Copco</li><li>TotalEnergies</li><li>Etex</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="container section split" id="ai">
+  <div class="split-main">
+    <p class="eyebrow">Het AI-verhaal</p>
+    <h2 class="section-title">AI vervangt geen projectleider. Het maakt er wel een betere van.</h2>
+    <p class="body">Ik gebruik AI dagelijks om offertes op te bouwen, briefings en scope te challengen en sneller tot een eerste versie te komen. Daarnaast bouwen we proofs of concept met Claude Code. Wat ik daarbij geleerd heb, geef ik door in een eigen cursus.</p>
+  </div>
+  <div class="split-side course-teaser">
+    <p class="eyebrow">Cursussen voor teams</p>
+    <h3>AI praktisch inzetten, in je eigen organisatie</h3>
+    <p class="body" style="color: var(--ink)">Hands-on sessies op maat van je team, te beginnen met Claude Design voor beginners.</p>
+    <a class="btn btn-dark" href="cursussen.php">Bekijk het aanbod</a>
+  </div>
+</section>
+
+<section class="band-navy" id="verwachten">
+  <div class="container section stack-lg">
+    <h2 class="section-title">Wat je van mij kan verwachten</h2>
+    <div class="grid grid-4">
+      <?php
+      $beloftes = [
+          ['Rust en structuur', 'Ook als het project onder druk staat.'],
+          ['Directe communicatie', 'Is iets niet haalbaar, dan hoor je dat vroeg, met opties erbij.'],
+          ['Brug tussen business en techniek', 'Zodat beide kanten elkaar begrijpen.'],
+          ['Eigenaarschap', 'Ik neem verantwoordelijkheid voor het resultaat, niet alleen voor de opvolging.'],
+      ];
+      foreach ($beloftes as $i => [$kop, $tekst]): ?>
+        <div class="card card-navy">
+          <p class="num"><?= sprintf('%02d', $i + 1) ?></p>
+          <h3><?= e($kop) ?></h3>
+          <p><?= e($tekst) ?></p>
+        </div>
+      <?php endforeach; ?>
+    </div>
+  </div>
+</section>
+
+<section class="container section">
+  <div class="card card-lg cta-row">
+    <div>
+      <h2>Wie ik ben, buiten de projectplanning</h2>
+      <p class="body">Mijn verhaal, de projecten die me vormden, en wat ik doe naast mijn werk.</p>
+    </div>
+    <a class="btn btn-outline" href="over-mij.php">Lees meer over mij</a>
+  </div>
+</section>
+<?php require __DIR__ . '/includes/footer.php'; ?>

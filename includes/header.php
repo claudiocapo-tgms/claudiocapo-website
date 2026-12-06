@@ -1,0 +1,37 @@
+<?php
+/** @var array $config  @var string $page  @var string $title  @var string $description */
+$nav = [
+    'home'      => ['Wat ik doe', 'index.php#aanpak'],
+    'over-mij'  => ['Over mij', 'over-mij.php'],
+    'ai'        => ['AI', 'index.php#ai'],
+    'cursussen' => ['Cursussen', 'cursussen.php'],
+    'contact'   => ['Contact', 'contact.php'],
+];
+?><!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><?= e($title) ?></title>
+<meta name="description" content="<?= e($description) ?>">
+<link rel="canonical" href="<?= e($config['site_url'] . '/' . ($page === 'home' ? '' : $page . '.php')) ?>">
+<meta property="og:title" content="<?= e($title) ?>">
+<meta property="og:description" content="<?= e($description) ?>">
+<meta property="og:image" content="<?= e($config['site_url']) ?>/assets/img/claudio.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.php"><?= e($config['site_name']) ?></a>
+    <nav class="nav" aria-label="Hoofdmenu">
+      <?php foreach ($nav as $key => [$label, $href]): ?>
+        <a href="<?= e($href) ?>"<?= $key === $page ? ' aria-current="page"' : '' ?>><?= e($label) ?></a>
+      <?php endforeach; ?>
+    </nav>
+  </div>
+</header>
+<main>
