@@ -17,5 +17,6 @@
     <p class="legal">&copy; <?= date('Y') ?> <?= e($config['site_name']) ?> &middot; <a href="cookies.php">Cookiebeleid</a></p>
   </div>
 </footer>
+<script src="assets/js/main.js?v=<?= filemtime(__DIR__ . '/../assets/js/main.js') ?>" defer></script>
 </body>
 </html>

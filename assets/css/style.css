@@ -162,7 +162,7 @@ p { margin: 0; }
 @keyframes drift-b { to { transform: translate(-160px, -70px) scale(1.2); } }
 @keyframes drift-c { to { transform: translate(180px, 60px) scale(1.1); } }
 
-.reveal { animation: rise .8s cubic-bezier(.2, .7, .2, 1) both; animation-delay: var(--d, 0s); }
+.reveal { animation: rise .8s cubic-bezier(.2, .7, .2, 1) backwards; animation-delay: var(--d, 0s); }
 @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
 
 .grad-text { color: var(--accent); background: linear-gradient(100deg, var(--accent) 0%, #DD5F1B 35%, var(--accent) 70%, #DD5F1B 100%); background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: shimmer 9s linear infinite; }
@@ -185,3 +185,17 @@ p { margin: 0; }
   .btn { transition: none; }
   .btn:hover { transform: none; }
 }
+
+/* Sticky menu met glaseffect */
+html { scroll-padding-top: 96px; }
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(247, 245, 240, .92); border-bottom: 1px solid transparent; transition: background-color .3s ease, border-color .3s ease, box-shadow .3s ease; }
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .site-header { background: rgba(247, 245, 240, .45); -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6); }
+  .site-header.is-scrolled { background: rgba(247, 245, 240, .65); }
+}
+.site-header.is-scrolled { border-bottom-color: rgba(227, 222, 211, .9); box-shadow: 0 8px 28px rgba(27, 31, 59, .07); }
+.site-header .container { transition: padding .25s ease; }
+.site-header.is-scrolled .container { padding-top: 14px; padding-bottom: 14px; }
+
+/* Smokey hero-tekst: de waarden worden bij het scrollen door main.js gezet */
+.hero-text > * { transform-origin: 0 50%; will-change: opacity, filter, transform; }
