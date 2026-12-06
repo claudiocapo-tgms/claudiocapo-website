@@ -2,11 +2,11 @@
 require __DIR__ . '/includes/bootstrap.php';
 $page = 'over-mij';
 $title = 'Over mij | Claudio Capodifoglia';
-$description = 'Bijna twintig jaar digitale projecten, van websites en contentplatformen tot marketing automation en customer journeys. Mijn verhaal en wat ik doe naast mijn werk.';
+$description = 'Een regisseur die structuur brengt in complexiteit. Ervaring met Bridgestone, Daikin, TotalEnergies, Atlas Copco en Etex, met teams over heel Europa.';
 require __DIR__ . '/includes/header.php';
 
 $projecten = [
-    ['Telenet', 'Drupal-contentplatform', 'Bouw van een contentplatform en mee vormgeven aan de eerste versie van Streams.'],
+    ['Telenet, in onderaanneming', 'Drupal-contentplatform', 'Bouw van een contentplatform en mee vormgeven aan de eerste versie van Streams.'],
     ['Daikin', 'Marketing automation in Salesforce', 'Veel flows in Pardot, bijgestuurd op open- en kliktracking, A/B-tests en herschreven copy.'],
     ['Atlas Copco', 'Customer journeys', 'Klantreizen over kanalen heen in kaart gebracht en vertaald naar concrete requirements.'],
     ['Bridgestone', 'Transformation platforms', 'Digitale platformen voor de transformatie van het merk, afgestemd tussen business, IT en marketing.'],
@@ -30,7 +30,7 @@ $referenties = [
   <div class="container section split">
     <h2 class="section-title split-side" style="flex-basis: 280px">Mijn verhaal</h2>
     <div class="split-main body" style="font-size: 18px; line-height: 1.7">
-      <p>Ik groeide op in digitale en creatieve omgevingen. Bij bureaus leerde ik projecten trekken voor merken als Telenet, Daikin, Bridgestone, Atlas Copco, TotalEnergies en Etex. Dat betekende telkens hetzelfde: begrijpen wat de business wil, vertalen naar wat technisch kan, en zorgen dat iedereen dezelfde kant op kijkt.</p>
+      <p>Ik groeide op in digitale en creatieve omgevingen. Bij bureaus leerde ik projecten trekken voor merken als Bridgestone, Daikin, TotalEnergies, Atlas Copco en Etex. Dat betekende telkens hetzelfde: begrijpen wat de business wil, vertalen naar wat technisch kan, en zorgen dat iedereen dezelfde kant op kijkt.</p>
       <p>Mijn sterkte zit niet in het luidst zijn aan tafel. Ik hou de touwtjes in handen, geef het team ruimte, luister en stuur bij waar het moet. Ik hou van duidelijkheid: heldere scope, heldere afspraken, en vroeg benoemen wat niet haalbaar is.</p>
       <p>De volgende stap die ik wil zetten, is meer eigenaarschap: dichter bij de uitvoering en verdere ontwikkeling van digitale projecten, en mensen helpen groeien in hun rol.</p>
     </div>

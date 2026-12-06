@@ -15,6 +15,9 @@ $nav = [
 <title><?= e($title) ?></title>
 <meta name="description" content="<?= e($description) ?>">
 <link rel="canonical" href="<?= e($config['site_url'] . '/' . ($page === 'home' ? '' : $page . '.php')) ?>">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_BE">
+<meta property="og:site_name" content="<?= e($config['site_name']) ?>">
 <meta property="og:title" content="<?= e($title) ?>">
 <meta property="og:description" content="<?= e($description) ?>">
 <meta property="og:image" content="<?= e($config['site_url']) ?>/assets/img/claudio.jpg">

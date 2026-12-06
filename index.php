@@ -2,7 +2,7 @@
 require __DIR__ . '/includes/bootstrap.php';
 $page = 'home';
 $title = 'Claudio Capodifoglia | Digital Delivery & Transformation Lead';
-$description = 'Digital Delivery & Transformation Lead. Bridging business, technology & teams, van briefing tot livegang. 15+ jaar ervaring in business, IT, UX en marketing.';
+$description = 'Op het kruispunt van business, technologie en mensen. 15+ jaar digital delivery: complexe ideeën omzetten in gestructureerde, werkbare oplossingen.';
 require __DIR__ . '/includes/header.php';
 ?>
 <section class="container hero" id="top">
@@ -36,7 +36,7 @@ require __DIR__ . '/includes/header.php';
     <div class="clients">
       <p class="label">Projecten voor onder meer</p>
       <ul class="client-list">
-        <li>Telenet</li><li>Daikin</li><li>Bridgestone</li><li>Atlas Copco</li><li>TotalEnergies</li><li>Etex</li>
+        <li>Daikin</li><li>Bridgestone</li><li>Atlas Copco</li><li>TotalEnergies</li><li>Etex</li>
       </ul>
     </div>
   </div>
