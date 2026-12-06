@@ -10,7 +10,7 @@ require __DIR__ . '/includes/header.php';
   <section class="container hero" id="top">
     <div class="hero-text">
       <p class="eyebrow reveal" style="--d: .05s">Digital delivery &amp; transformatie</p>
-      <h1 class="hero-title reveal" style="--d: .15s">Ik werk op het <span class="grad-text">kruispunt</span> van business, technologie en mensen.</h1>
+      <h1 class="hero-title reveal" style="--d: .15s">Op het <span class="grad-text">kruispunt</span> van business, technologie en mensen.</h1>
       <p class="lead reveal" style="--d: .3s">15+ jaar ervaring in digital delivery. Ik zet complexe ideeën om in gestructureerde, werkbare oplossingen, en zorg dat teams met vertrouwen vooruit kunnen.</p>
       <div class="buttons reveal" style="--d: .45s">
         <a class="btn btn-dark" href="#aanpak">Bekijk mijn aanpak</a>
