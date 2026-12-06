@@ -45,7 +45,7 @@ require __DIR__ . '/includes/header.php';
     <div class="clients">
       <p class="label">Projecten via agencies, onder meer voor</p>
       <ul class="client-list">
-        <li>Daikin</li><li>Bridgestone</li><li>Atlas Copco</li><li>TotalEnergies</li><li>Etex</li>
+        <li>Daikin</li><li>Bridgestone</li><li>Atlas Copco</li><li>TotalEnergies</li><li>Etex</li><li>Telenet</li><li>Securitas</li>
       </ul>
     </div>
   </div>

@@ -6,7 +6,7 @@ $description = 'Een regisseur die structuur brengt in complexiteit. Ervaring met
 require __DIR__ . '/includes/header.php';
 
 $projecten = [
-    ['Telenet, in onderaanneming', 'Drupal-contentplatform', 'Bouw van een contentplatform en mee vormgeven aan de eerste versie van Streams.'],
+    ['Telenet', 'Drupal-contentplatform', 'Bouw van een contentplatform en mee vormgeven aan de eerste versie van Streams.'],
     ['Daikin', 'Marketing automation in Salesforce', 'Veel flows in Pardot, bijgestuurd op open- en kliktracking, A/B-tests en herschreven copy.'],
     ['Atlas Copco', 'Customer journeys', 'Klantreizen over kanalen heen in kaart gebracht en vertaald naar concrete requirements.'],
     ['Bridgestone', 'Transformation platforms', 'Digitale platformen voor de transformatie van het merk, afgestemd tussen business, IT en marketing.'],
@@ -39,6 +39,7 @@ $referenties = [
 
 <section class="container section stack-lg">
   <h2 class="section-title">Projecten die me vormden</h2>
+  <p class="body" style="max-width: 720px">Alle projecten hieronder deed ik via agencies, voor hun klanten.</p>
   <div class="grid grid-4">
     <?php foreach ($projecten as [$klant, $kop, $tekst]): ?>
       <article class="card">
