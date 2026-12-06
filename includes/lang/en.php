@@ -55,7 +55,7 @@ return [
             'large' => [
                 'eyebrow' => 'Larger organisations',
                 'title'   => 'Clarity between business and IT',
-                'body'    => 'In larger organisations the complexity sits in the people between business, IT, UX and external partners. Platforms and programmes such as a Drupal content platform, marketing automation flows and customer journeys across channels: those are what I led. Agile, Scrum and Prince2 are my toolkit, and I choose the method that fits the project.',
+                'body'    => 'In larger organisations the complexity sits in the people between business, IT, UX and external partners. I led platforms and programmes such as a Drupal content platform, marketing automation flows and customer journeys across channels. Agile, Scrum and Prince2 are my toolkit, and I choose the method that fits the project.',
             ],
             'clients' => 'Projects via agencies, including for',
         ],
@@ -76,7 +76,7 @@ return [
                 ['Structure, even under pressure', 'Clear priorities and agreements, even when the deadline closes in.'],
                 ['Direct communication', "If something isn't feasible, you hear it early, with options attached."],
                 ['A bridge between business and tech', 'So both sides understand each other.'],
-                ['Ownership', 'Taking responsibility for the result, not just the follow-up.'],
+                ['Ownership', 'Taking responsibility for the result, not just the follow-through.'],
             ],
         ],
         'cta' => [
@@ -104,7 +104,7 @@ return [
             'intro' => 'All the projects below were done via agencies, for their clients.',
             'items' => [
                 ['Telenet', 'Drupal content platform', 'Built a content platform and helped shape the first version of Streams.'],
-                ['Daikin', 'Marketing automation in Salesforce', 'Many flows in Pardot, tuned on open and click tracking, A/B tests and rewritten copy.'],
+                ['Daikin', 'Marketing automation in Salesforce', 'Many flows in Pardot, optimised based on open and click tracking, A/B tests and rewritten copy.'],
                 ['Atlas Copco', 'Customer journeys', 'Mapped customer journeys across channels and translated them into concrete requirements.'],
                 ['Bridgestone', 'Transformation platforms', "Digital platforms for the brand's transformation, aligned across business, IT and marketing."],
             ],
