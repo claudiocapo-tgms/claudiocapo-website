@@ -22,7 +22,7 @@ $referenties = [
   <div class="hero-text">
     <p class="eyebrow">Over mij</p>
     <h1 class="page-title">Een regisseur tussen business, techniek en creatie.</h1>
-    <p class="lead">Ik ben Claudio. Al meer dan 15 jaar leid ik digitale projecten, van websites en contentplatformen tot marketing automation en customer journeys. Ik werk in het Nederlands en het Engels, en voel me het best waar veel mensen, systemen en belangen samenkomen.</p>
+    <p class="lead">Hallo, ik ben Claudio. Al meer dan 15 jaar leid ik digitale projecten, van websites en contentplatformen tot marketing automation en customer journeys. Mijn werktalen zijn Nederlands en Engels, en ik voel me het best waar veel mensen, systemen en belangen samenkomen.</p>
   </div>
 </section>
 
@@ -30,8 +30,8 @@ $referenties = [
   <div class="container section split">
     <h2 class="section-title split-side" style="flex-basis: 280px">Mijn verhaal</h2>
     <div class="split-main body" style="font-size: 18px; line-height: 1.7">
-      <p>Ik groeide op in digitale en creatieve omgevingen. Bij bureaus leerde ik projecten trekken voor merken als Bridgestone, Daikin, TotalEnergies, Atlas Copco en Etex. Dat betekende telkens hetzelfde: begrijpen wat de business wil, vertalen naar wat technisch kan, en zorgen dat iedereen dezelfde kant op kijkt.</p>
-      <p>Mijn sterkte zit niet in het luidst zijn aan tafel. Ik hou de touwtjes in handen, geef het team ruimte, luister en stuur bij waar het moet. Ik hou van duidelijkheid: heldere scope, heldere afspraken, en vroeg benoemen wat niet haalbaar is.</p>
+      <p>Mijn start lag in digitale en creatieve omgevingen. Bij bureaus leerde ik projecten trekken voor merken als Bridgestone, Daikin, TotalEnergies, Atlas Copco en Etex. Dat betekende telkens hetzelfde: begrijpen wat de business wil, vertalen naar wat technisch kan, en zorgen dat iedereen dezelfde kant op kijkt.</p>
+      <p>Mijn sterkte zit niet in het luidst zijn aan tafel. De touwtjes houd ik in handen, het team krijgt ruimte, en waar het moet luister ik en stuur ik bij. Duidelijkheid vind ik belangrijk: heldere scope, heldere afspraken, en vroeg benoemen wat niet haalbaar is.</p>
       <p>De volgende stap die ik wil zetten, is meer eigenaarschap: dichter bij de uitvoering en verdere ontwikkeling van digitale projecten, en mensen helpen groeien in hun rol.</p>
     </div>
   </div>

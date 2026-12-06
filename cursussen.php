@@ -56,10 +56,10 @@ require __DIR__ . '/includes/header.php';
 <section class="container section split" id="aanvraag">
   <div class="split-side stack">
     <h2 class="section-title">Een cursus aanvragen</h2>
-    <p class="lead">Vertel kort wie je team is en wat jullie willen bereiken. Ik neem zo snel mogelijk contact op om de inhoud, timing en prijs af te stemmen.</p>
+    <p class="lead">Vertel kort wie je team is en wat jullie willen bereiken. Zo snel mogelijk neem ik contact op om de inhoud, timing en prijs af te stemmen.</p>
   </div>
   <form class="form split-main" method="post" action="cursussen.php#aanvraag" novalidate>
-    <?php render_notice($form, 'Bedankt voor je aanvraag. Ik neem zo snel mogelijk contact met je op.'); ?>
+    <?php render_notice($form, 'Bedankt voor je aanvraag. Zo snel mogelijk neem ik contact met je op.'); ?>
     <?php form_guard(); ?>
     <div class="field"><label for="naam">Naam</label><input id="naam" name="naam" type="text" autocomplete="name" required value="<?= e($old['naam'] ?? '') ?>"></div>
     <div class="field"><label for="bedrijf">Organisatie</label><input id="bedrijf" name="bedrijf" type="text" autocomplete="organization" required value="<?= e($old['bedrijf'] ?? '') ?>"></div>

@@ -29,7 +29,7 @@ require __DIR__ . '/includes/header.php';
     </div>
   </div>
   <form class="form split-main" method="post" action="contact.php" novalidate style="align-self: flex-start">
-    <?php render_notice($form, 'Bedankt voor je bericht. Ik neem zo snel mogelijk contact met je op.'); ?>
+    <?php render_notice($form, 'Bedankt voor je bericht. Zo snel mogelijk neem ik contact met je op.'); ?>
     <?php form_guard(); ?>
     <div class="field"><label for="naam">Naam</label><input id="naam" name="naam" type="text" autocomplete="name" required value="<?= e($old['naam'] ?? '') ?>"></div>
     <div class="field"><label for="bedrijf">Organisatie</label><input id="bedrijf" name="bedrijf" type="text" autocomplete="organization" value="<?= e($old['bedrijf'] ?? '') ?>"></div>
