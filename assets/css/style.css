@@ -199,3 +199,7 @@ html { scroll-padding-top: 96px; }
 
 /* Smokey hero-tekst: de waarden worden bij het scrollen door main.js gezet */
 .hero-text > * { transform-origin: 0 50%; will-change: opacity, filter, transform; }
+
+.more-link { margin: 0; font-size: 17px; font-weight: 600; }
+.more-link a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; text-decoration-thickness: 2px; }
+.more-link a:hover { color: var(--accent); }

@@ -49,6 +49,7 @@ $referenties = [
       </article>
     <?php endforeach; ?>
   </div>
+  <p class="more-link"><a href="<?= e($config['linkedin']) ?>" target="_blank" rel="noopener">&hellip; en meer op LinkedIn <span aria-hidden="true">&rarr;</span></a></p>
 </section>
 
 <section class="band-navy">
