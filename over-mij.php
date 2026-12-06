@@ -55,7 +55,7 @@ $referenties = [
     <div class="stack" style="max-width: 760px">
       <p class="eyebrow">Naast mijn werk</p>
       <h2 class="section-title">Muziek, community en zelf bouwen</h2>
-      <p style="font-size: 18px; line-height: 1.7; color: var(--navy-text)">Sinds mijn achttiende organiseer ik events met lokaal talent. Vandaag run ik drie platenlabels en het online muziekmagazine Tanzgemeinschaft, waarvoor ik ook zelf tools en WordPress-plugins bouw. Het houdt me scherp in wat ik ook in mijn werk doe: publiek opbouwen, content plannen en internationaal samenwerken. Daarnaast kook en pluk ik graag met de seizoenen mee, en schrijf ik op wat werkt.</p>
+      <p style="font-size: 18px; line-height: 1.7; color: var(--navy-text)">Sinds mijn 18 organiseer ik events. Vandaag run ik drie platenlabels en het online muziekmagazine Tanzgemeinschaft, waarvoor ik ook zelf tools en WordPress-plugins bouw. Het houdt me scherp in wat ik ook in mijn werk doe: publiek opbouwen, content plannen en internationaal samenwerken. Daarnaast kook en pluk ik graag met de seizoenen mee, en schrijf ik op wat werkt.</p>
     </div>
     <div class="grid grid-3">
       <?php foreach ($referenties as [$soort, $naam, $tekst, $url, $actie]): ?>

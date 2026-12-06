@@ -31,7 +31,7 @@ require __DIR__ . '/includes/header.php';
         <span class="badge">Beschikbaar</span>
         <h3 style="font-size: 32px">Claude Design voor beginners</h3>
         <p class="body">Voor marketing-, communicatie- en projectteams die zelf sneller visuals willen maken: affiches, social posts en eenvoudige ontwerpen, zonder telkens te wachten op een designer.</p>
-        <p class="small"><strong style="color: var(--ink)">Formaat:</strong> [DUUR, bv. halve dag] · max. [AANTAL] deelnemers · bij jullie of online</p>
+        <p class="small"><strong style="color: var(--ink)">Formaat:</strong> 3 uur · max. 10 deelnemers · bij jullie of online</p>
         <p class="small"><strong style="color: var(--ink)">Prijs:</strong> op aanvraag</p>
       </div>
       <div class="course-side">
