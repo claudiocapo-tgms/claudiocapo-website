@@ -74,7 +74,7 @@ require __DIR__ . '/includes/header.php';
           ['Structuur, ook onder druk', 'Duidelijke prioriteiten en afspraken, ook als de deadline nadert.'],
           ['Directe communicatie', 'Is iets niet haalbaar, dan hoor je dat vroeg, met opties erbij.'],
           ['Brug tussen business en techniek', 'Zodat beide kanten elkaar begrijpen.'],
-          ['Eigenaarschap', 'Ik neem verantwoordelijkheid voor het resultaat, niet alleen voor de opvolging.'],
+          ['Eigenaarschap', 'Verantwoordelijkheid nemen voor het resultaat, niet alleen voor de opvolging.'],
       ];
       foreach ($beloftes as $i => [$kop, $tekst]): ?>
         <div class="card card-navy">
