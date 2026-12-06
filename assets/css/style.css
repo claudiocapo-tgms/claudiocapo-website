@@ -113,6 +113,7 @@ p { margin: 0; }
 .cta-row h2 { font-size: clamp(28px, 3.5vw, 36px); line-height: 1.15; }
 .site-footer { background: var(--card); border-top: 2px solid var(--line); padding-top: 80px; padding-bottom: 80px; }
 .legal { margin-top: 48px; font-size: 14px; color: var(--muted); }
+.legal a { color: inherit; text-decoration: underline; }
 
 /* Course page */
 .badge { align-self: flex-start; padding: 8px 16px; border-radius: 18px; font-size: 14px; font-weight: 600; background: var(--sun); color: var(--ink); }

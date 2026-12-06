@@ -14,7 +14,7 @@
       </div>
     </div>
     <?php endif; ?>
-    <p class="legal">&copy; <?= date('Y') ?> <?= e($config['site_name']) ?></p>
+    <p class="legal">&copy; <?= date('Y') ?> <?= e($config['site_name']) ?> &middot; <a href="cookies.php">Cookiebeleid</a></p>
   </div>
 </footer>
 </body>

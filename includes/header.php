@@ -11,6 +11,8 @@ $nav = [
 <html lang="nl">
 <head>
 <meta charset="utf-8">
+<!-- Cookiebot: moet als eerste script in de head staan -->
+<script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="ba3ce9ea-0010-42fd-9f67-e8ef1a45d4a2" data-blockingmode="auto" type="text/javascript"></script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
