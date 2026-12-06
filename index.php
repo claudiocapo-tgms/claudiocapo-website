@@ -1,8 +1,8 @@
 <?php
 require __DIR__ . '/includes/bootstrap.php';
 $page = 'home';
-$title = 'Claudio Capodifoglia, digital projectmanager';
-$description = 'Digital projectmanager met meer dan 15 jaar ervaring tussen business, IT, UX en marketing. Structuur in digitale projecten, van briefing tot livegang.';
+$title = 'Claudio Capodifoglia | Digital Delivery & Transformation Lead';
+$description = 'Digital Delivery & Transformation Lead. Bridging business, technology & teams, van briefing tot livegang. 15+ jaar ervaring in business, IT, UX en marketing.';
 require __DIR__ . '/includes/header.php';
 ?>
 <section class="container hero" id="top">
