@@ -59,16 +59,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <?php foreach ($nav as $key => [$label, $href]): ?>
         <a href="<?= e($href) ?>"<?= $key === $page ? ' aria-current="page"' : '' ?>><?= e($label) ?></a>
       <?php endforeach; ?>
-      <span class="lang-switch" role="group" aria-label="<?= t('switch.label') ?>">
-        <?php foreach (['en', 'nl'] as $code): ?>
-          <?php if ($code === $lang): ?>
-            <span aria-current="true"><?= t('switch.' . $code) ?></span>
-          <?php else: ?>
-            <a href="<?= e($switchTo) ?>" hreflang="<?= $code ?>" lang="<?= $code ?>"><?= t('switch.' . $code) ?></a>
-          <?php endif; ?>
-        <?php endforeach; ?>
-      </span>
     </nav>
+    <span class="lang-switch" role="group" aria-label="<?= t('switch.label') ?>">
+      <?php foreach (['en', 'nl'] as $code): ?>
+        <?php if ($code === $lang): ?>
+          <span aria-current="true"><?= t('switch.' . $code) ?></span>
+        <?php else: ?>
+          <a href="<?= e($switchTo) ?>" hreflang="<?= $code ?>" lang="<?= $code ?>"><?= t('switch.' . $code) ?></a>
+        <?php endif; ?>
+      <?php endforeach; ?>
+    </span>
   </div>
 </header>
 <main>
