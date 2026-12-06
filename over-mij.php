@@ -30,7 +30,7 @@ $referenties = [
   <div class="container section split">
     <h2 class="section-title split-side" style="flex-basis: 280px">Mijn verhaal</h2>
     <div class="split-main body" style="font-size: 18px; line-height: 1.7">
-      <p>Bij digitale en creatieve bureaus leerde ik projecten trekken voor merken als Bridgestone, Daikin, TotalEnergies, Atlas Copco en Etex. Dat betekende telkens hetzelfde: begrijpen wat de business wil, vertalen naar wat technisch kan, en zorgen dat iedereen dezelfde kant op kijkt.</p>
+      <p>Bij digitale en creatieve agencies leerde ik projecten trekken voor merken als Bridgestone, Daikin, TotalEnergies, Atlas Copco en Etex. Dat betekende telkens hetzelfde: begrijpen wat de business wil, vertalen naar wat technisch kan, en zorgen dat iedereen dezelfde kant op kijkt.</p>
       <p>Mijn sterkte zit niet in het luidst zijn aan tafel. De touwtjes houd ik in handen, het team krijgt ruimte, en waar het moet luister ik en stuur ik bij. Duidelijkheid vind ik belangrijk: heldere scope, heldere afspraken, en vroeg benoemen wat niet haalbaar is.</p>
       <p>De volgende stap die ik wil zetten, is meer eigenaarschap: dichter bij de uitvoering en verdere ontwikkeling van digitale projecten, en mensen helpen groeien in hun rol.</p>
     </div>
