@@ -45,7 +45,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <header class="site-header">
   <div class="container">
-    <a class="brand" href="index.php"><?= e($config['site_name']) ?></a>
+    <a class="brand" href="index.php"><img class="brand-mark" src="favicon.svg" alt="" width="32" height="32"><span><?= e($config['site_name']) ?></span></a>
     <nav class="nav" aria-label="Hoofdmenu">
       <?php foreach ($nav as $key => [$label, $href]): ?>
         <a href="<?= e($href) ?>"<?= $key === $page ? ' aria-current="page"' : '' ?>><?= e($label) ?></a>
