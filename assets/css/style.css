@@ -210,5 +210,5 @@ html { scroll-padding-top: 96px; }
 .brand:hover .brand-mark { transform: rotate(-8deg) scale(1.06); }
 @media (prefers-reduced-motion: reduce) { .brand-mark { transition: none; } .brand:hover .brand-mark { transform: none; } }
 
-.text-link { color: inherit; font-weight: 600; text-decoration: underline; text-decoration-color: var(--coral-light); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.text-link { white-space: nowrap; color: inherit; font-weight: 600; text-decoration: underline; text-decoration-color: var(--coral-light); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .text-link:hover { color: var(--card); }
