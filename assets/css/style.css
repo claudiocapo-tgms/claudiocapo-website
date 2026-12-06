@@ -117,9 +117,11 @@ p { margin: 0; }
 /* Course page */
 .badge { align-self: flex-start; padding: 8px 16px; border-radius: 18px; font-size: 14px; font-weight: 600; background: var(--sun); color: var(--ink); }
 .badge-muted { background: var(--line); }
-.course { display: flex; flex-wrap: wrap; gap: 40px; }
-.course-main { flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
-.course-side { flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px; }
+.course { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 40px; }
+.course-body { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 28px; }
+.course-main { display: flex; flex-direction: column; gap: 16px; }
+.course-side { display: flex; flex-direction: column; gap: 12px; }
+.course-art { flex: 0 1 280px; width: 280px; max-width: 100%; height: auto; border-radius: var(--radius-md); }
 .course-side ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.5; }
 .card-dashed { border-style: dashed; background: transparent; }
 

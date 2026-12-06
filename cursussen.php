@@ -27,6 +27,7 @@ require __DIR__ . '/includes/header.php';
   <div class="container section stack" style="gap: 32px">
     <h2 class="section-title">Het aanbod</h2>
     <article class="card card-lg card-on-card course">
+      <div class="course-body">
       <div class="course-main">
         <span class="badge">Beschikbaar</span>
         <h3 style="font-size: 32px">Claude Design voor beginners</h3>
@@ -45,6 +46,8 @@ require __DIR__ . '/includes/header.php';
           <li>Delen en nalezen met je team</li>
         </ul>
       </div>
+      </div>
+      <img class="course-art" src="assets/img/cursus-claude-design.png" alt="" width="548" height="740" loading="lazy">
     </article>
     <!-- Volgende cursus: kopieer het article-blok hierboven en zet de badge op "In voorbereiding" (class="badge badge-muted"). -->
   </div>
