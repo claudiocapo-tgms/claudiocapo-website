@@ -5,18 +5,27 @@ $title = 'Claudio Capodifoglia | Digital Delivery & Transformation Lead';
 $description = 'Op het kruispunt van business, technologie en mensen. 15+ jaar digital delivery: complexe ideeën omzetten in gestructureerde, werkbare oplossingen.';
 require __DIR__ . '/includes/header.php';
 ?>
-<section class="container hero" id="top">
-  <div class="hero-text">
-    <p class="eyebrow">Digital delivery &amp; transformatie</p>
-    <h1 class="hero-title">Ik werk op het kruispunt van business, technologie en mensen.</h1>
-    <p class="lead">15+ jaar ervaring in digital delivery. Ik zet complexe ideeën om in gestructureerde, werkbare oplossingen, en zorg dat teams met vertrouwen vooruit kunnen.</p>
-    <div class="buttons">
-      <a class="btn btn-dark" href="#aanpak">Bekijk mijn aanpak</a>
-      <a class="btn btn-outline" href="contact.php">Neem contact op</a>
+<div class="hero-wrap">
+  <div class="hero-bg" aria-hidden="true"><span class="blob blob-sun"></span><span class="blob blob-coral"></span><span class="blob blob-accent"></span></div>
+  <section class="container hero" id="top">
+    <div class="hero-text">
+      <p class="eyebrow reveal" style="--d: .05s">Digital delivery &amp; transformatie</p>
+      <h1 class="hero-title reveal" style="--d: .15s">Ik werk op het <span class="grad-text">kruispunt</span> van business, technologie en mensen.</h1>
+      <p class="lead reveal" style="--d: .3s">15+ jaar ervaring in digital delivery. Ik zet complexe ideeën om in gestructureerde, werkbare oplossingen, en zorg dat teams met vertrouwen vooruit kunnen.</p>
+      <div class="buttons reveal" style="--d: .45s">
+        <a class="btn btn-dark" href="#aanpak">Bekijk mijn aanpak</a>
+        <a class="btn btn-outline" href="contact.php">Neem contact op</a>
+      </div>
     </div>
-  </div>
-  <img class="portrait-round" src="assets/img/claudio.jpg" alt="Portret van Claudio Capodifoglia" width="240" height="240">
-</section>
+    <div class="portrait-wrap reveal" style="--d: .35s">
+      <svg class="portrait-ring" viewBox="0 0 100 100" aria-hidden="true">
+        <defs><path id="ring-path" d="M 50,50 m -44,0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0"/></defs>
+        <text><textPath href="#ring-path" textLength="270" lengthAdjust="spacing">Digital delivery • Transformatie • Business • Technologie • Mensen • </textPath></text>
+      </svg>
+      <img class="portrait-round" src="assets/img/claudio.jpg" alt="Portret van Claudio Capodifoglia" width="240" height="240">
+    </div>
+  </section>
+</div>
 
 <section class="band" id="aanpak">
   <div class="container section stack-lg">
