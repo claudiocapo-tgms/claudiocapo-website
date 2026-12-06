@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Inter:wght@600&display=swap">
+<style>
+:root { --bg:#1B1F3B; --l1:#F7F5F0; --l2:#F2C14E; --l3:#FF8A5C; --tag:#C9CCE0; }
+body.orange { --bg:#C2410C; --l1:#F7F5F0; --l2:#F2C14E; --l3:#1B1F3B; --tag:#F7F5F0; }
+* { margin:0; box-sizing:border-box; }
+html,body { width:1584px; height:396px; overflow:hidden; background:var(--bg); }
+.name { position:absolute; left:0; width:1584px; text-align:center; font:700 92px/92px "Space Grotesk",Arial,sans-serif; letter-spacing:-.01em; text-transform:uppercase; white-space:nowrap; }
+.n1 { top:44px; color:var(--l1); }
+.n2 { top:136px; color:var(--l2); transform:scaleY(-1); clip-path:inset(38% 0 0 0); }
+.n3 { top:194px; color:var(--l3); clip-path:inset(0 0 50% 0); transform:scaleY(-1); -webkit-mask-image:repeating-linear-gradient(to bottom,#000 0 5px,transparent 5px 11px); mask-image:repeating-linear-gradient(to bottom,#000 0 5px,transparent 5px 11px); }
+.tag { position:absolute; left:0; width:1584px; top:340px; text-align:center; font:600 20px/1 Inter,Arial,sans-serif; letter-spacing:.32em; text-transform:uppercase; color:var(--tag); }
+</style></head>
+<body>
+<div class="name n1">Claudio Capodifoglia</div>
+<div class="name n2" aria-hidden="true">Claudio Capodifoglia</div>
+<div class="name n3" aria-hidden="true">Claudio Capodifoglia</div>
+<div class="tag">Digital Delivery &amp; Transformation Lead</div>
+<script>if(location.hash==='#orange')document.body.classList.add('orange')</script>
+</body></html>
