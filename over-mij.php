@@ -22,7 +22,7 @@ $referenties = [
   <div class="hero-text">
     <p class="eyebrow">Over mij</p>
     <h1 class="page-title">Een regisseur tussen business, techniek en creatie.</h1>
-    <p class="lead">Hallo, ik ben Claudio. Al meer dan 15 jaar leid ik digitale projecten, van websites en contentplatformen tot marketing automation en customer journeys. Mijn werktalen zijn Nederlands en Engels, en ik voel me het best waar veel mensen, systemen en belangen samenkomen.</p>
+    <p class="lead">Hallo, ik ben Claudio. Al meer dan 15 jaar leid ik digitale projecten, van websites en contentplatformen tot marketing automation en customer journeys.</p>
   </div>
 </section>
 
