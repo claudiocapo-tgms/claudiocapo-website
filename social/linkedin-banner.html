@@ -11,15 +11,11 @@ html,body { width:1584px; height:396px; overflow:hidden; background:var(--paper)
 .b3 { width:460px; height:460px; background:var(--accent);left:-170px; top:30px;   opacity:.20; }
 .b4 { width:420px; height:420px; background:var(--sun);   left:260px;  top:240px;  opacity:.38; }
 .b5 { width:380px; height:380px; background:var(--coral); left:560px;  top:-230px; opacity:.30; }
-.mark { position:absolute; left:792px; top:198px; width:150px; height:150px; margin:-75px 0 0 -75px; filter:drop-shadow(0 10px 22px rgba(27,31,59,.22)); }
-.ring { position:absolute; left:792px; top:198px; width:340px; height:340px; margin:-170px 0 0 -170px; }
-.ring text { font:600 8.4px Inter,Arial,sans-serif; letter-spacing:.1em; text-transform:uppercase; fill:var(--ink); }
+.mark { position:absolute; left:792px; top:176px; width:150px; height:150px; margin:-75px 0 0 -75px; filter:drop-shadow(0 10px 22px rgba(27,31,59,.22)); }
+.tag { position:absolute; left:0; width:1584px; top:280px; text-align:center; font:600 17px/1 Inter,Arial,sans-serif; letter-spacing:.3em; text-transform:uppercase; color:var(--ink); }
 </style></head>
 <body>
 <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span><span class="blob b5"></span>
-<svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
-  <defs><path id="rp" d="M 50,50 m -43,0 a 43,43 0 1,1 86,0 a 43,43 0 1,1 -86,0"/></defs>
-  <text><textPath href="#rp" textLength="268" lengthAdjust="spacing">Digital delivery • Transformatie • Business • Technologie • Mensen • </textPath></text>
-</svg>
 <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1B1F3B"/><path d="M44.02 19.98A17 17 0 1 0 44.02 44.02" fill="none" stroke="#F7F5F0" stroke-width="9" stroke-linecap="round"/><circle cx="45" cy="32" r="5" fill="#F2C14E"/></svg>
+<div class="tag">Digital delivery &bull; Transformatie &bull; Business &bull; Technologie &bull; Mensen</div>
 </body></html>
