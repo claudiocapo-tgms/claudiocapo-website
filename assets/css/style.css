@@ -209,3 +209,6 @@ html { scroll-padding-top: 96px; }
 .brand-mark { width: 32px; height: 32px; border-radius: 8px; transition: transform .35s cubic-bezier(.2, .7, .2, 1); }
 .brand:hover .brand-mark { transform: rotate(-8deg) scale(1.06); }
 @media (prefers-reduced-motion: reduce) { .brand-mark { transition: none; } .brand:hover .brand-mark { transform: none; } }
+
+.text-link { color: inherit; font-weight: 600; text-decoration: underline; text-decoration-color: var(--coral-light); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.text-link:hover { color: var(--card); }
