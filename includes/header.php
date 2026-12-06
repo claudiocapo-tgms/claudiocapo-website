@@ -14,6 +14,9 @@ $nav = [
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= e($title) ?></title>
 <meta name="description" content="<?= e($description) ?>">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="<?= e($config['site_url'] . '/' . ($page === 'home' ? '' : $page . '.php')) ?>">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nl_BE">
