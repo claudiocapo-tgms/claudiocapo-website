@@ -1,0 +1,186 @@
+<?php
+// Nederlandse teksten. Platte tekst, behalve sleutels die op _html eindigen (die mogen HTML bevatten).
+return [
+    'html_lang' => 'nl',
+    'og_locale' => 'nl_BE',
+    'cookiebot_culture' => 'NL',
+    'menu_label' => 'Hoofdmenu',
+
+    'nav' => [
+        'home'    => 'Wat ik doe',
+        'about'   => 'Over mij',
+        'ai'      => 'AI',
+        'courses' => 'Cursussen',
+        'contact' => 'Contact',
+    ],
+    'switch' => ['label' => 'Taal', 'en' => 'EN', 'nl' => 'NL'],
+
+    'footer' => [
+        'cta_title' => 'Zin om eens van gedachten te wisselen?',
+        'cta_body'  => 'Over digitale projecten, de cursus of hoe je AI zinvol inzet in je team. Stuur me gerust een bericht.',
+        'cta_btn'   => 'Stuur een bericht',
+        'linkedin'  => 'LinkedIn',
+        'cookies'   => 'Cookiebeleid',
+    ],
+
+    'form' => [
+        'session'      => 'Je sessie is verlopen. Laad de pagina opnieuw en probeer nog eens.',
+        'required'     => '{label} is verplicht.',
+        'email'        => 'Vul een geldig e-mailadres in.',
+        'option'       => 'Kies een geldige optie bij {label}.',
+        'toolong'      => '{label} is te lang.',
+        'mailfail'     => 'Je bericht kon niet verstuurd worden. Mail me rechtstreeks op {email}.',
+        'subject_from' => ' van ',
+        'unknown'      => 'Onbekend',
+        'honeypot'     => 'Laat dit veld leeg',
+    ],
+
+    'home' => [
+        'title'       => 'Claudio Capodifoglia | Digital Delivery & Transformation Lead',
+        'description' => 'Op het kruispunt van business, technologie en mensen. 15+ jaar digital delivery: complexe ideeën omzetten in gestructureerde, werkbare oplossingen.',
+        'eyebrow'     => 'Digital delivery & transformatie',
+        'h1_html'     => "Op het <span class='grad-text'>kruispunt</span> van business, technologie en mensen.",
+        'lead'        => '15+ jaar ervaring in digital delivery. Complexe ideeën zet ik om in gestructureerde, werkbare oplossingen, en ik zorg dat teams met vertrouwen vooruit kunnen.',
+        'btn_approach' => 'Bekijk mijn aanpak',
+        'btn_contact'  => 'Neem contact op',
+        'ring'        => 'Digital delivery • Transformatie • Business • Technologie • Mensen • ',
+        'portrait_alt' => 'Portret van Claudio Capodifoglia',
+        'approach' => [
+            'title' => 'Waar ik het verschil maak',
+            'small' => [
+                'eyebrow' => 'Kleinere organisaties',
+                'title'   => 'Iemand die het project trekt',
+                'body'    => 'In een KMO is er vaak niemand die digitale projecten van begin tot einde trekt. Structuur is wat ik breng: scope, planning en budget helder, partners en leveranciers aangestuurd, beslissingen genomen. De technische kant ken ik goed genoeg om voorstellen van developers en leveranciers te challengen, en de marketingkant om te bewaken dat het resultaat ook iets oplevert.',
+            ],
+            'large' => [
+                'eyebrow' => 'Grotere organisaties',
+                'title'   => 'Overzicht tussen business en IT',
+                'body'    => 'In grotere organisaties zit de complexiteit in de mensen tussen business, IT, UX en externe partners. Platformen en trajecten zoals een Drupal-contentplatform, marketing automation-flows en customer journeys over kanalen heen: die leidde ik. Agile, Scrum en Prince2 zijn mijn gereedschap, en ik kies de methode die bij het project past.',
+            ],
+            'clients' => 'Projecten via agencies, onder meer voor',
+        ],
+        'ai' => [
+            'eyebrow' => 'Het AI-verhaal',
+            'title'   => 'AI vervangt geen projectleider. Het maakt er wel een betere van.',
+            'body'    => 'AI gebruik ik dagelijks om offertes op te bouwen, briefings en scope te challengen en sneller tot een eerste versie te komen. Daarnaast bouwen we proofs of concept met Claude Code. Wat ik daarbij geleerd heb, geef ik door in een eigen cursus.',
+            'teaser'  => [
+                'eyebrow' => 'Cursussen voor teams',
+                'title'   => 'AI praktisch inzetten, in je eigen organisatie',
+                'body'    => 'Hands-on sessies op maat van je team, te beginnen met Claude Design voor beginners.',
+                'btn'     => 'Bekijk het aanbod',
+            ],
+        ],
+        'expect' => [
+            'title' => 'Wat je van mij kan verwachten',
+            'items' => [
+                ['Structuur, ook onder druk', 'Duidelijke prioriteiten en afspraken, ook als de deadline nadert.'],
+                ['Directe communicatie', 'Is iets niet haalbaar, dan hoor je dat vroeg, met opties erbij.'],
+                ['Brug tussen business en techniek', 'Zodat beide kanten elkaar begrijpen.'],
+                ['Eigenaarschap', 'Verantwoordelijkheid nemen voor het resultaat, niet alleen voor de opvolging.'],
+            ],
+        ],
+        'cta' => [
+            'title' => 'Wie ik ben, buiten de projectplanning',
+            'body'  => 'Mijn verhaal, de projecten die me vormden, en wat ik doe naast mijn werk.',
+            'btn'   => 'Lees meer over mij',
+        ],
+    ],
+
+    'about' => [
+        'title'       => 'Over mij | Claudio Capodifoglia',
+        'description' => 'Een regisseur die structuur brengt in complexiteit. Ervaring met Bridgestone, Daikin, TotalEnergies, Atlas Copco en Etex, met teams over heel Europa.',
+        'portrait_alt' => 'Portret van Claudio Capodifoglia',
+        'eyebrow'     => 'Over mij',
+        'h1'          => 'Een regisseur tussen business, techniek en creatie.',
+        'lead'        => 'Hallo, ik ben Claudio. Al meer dan 15 jaar leid ik digitale projecten, van websites en contentplatformen tot marketing automation en customer journeys.',
+        'story' => [
+            'title' => 'Mijn verhaal',
+            'p1' => 'Bij digitale en creatieve agencies leerde ik projecten trekken voor merken als Bridgestone, Daikin, TotalEnergies, Atlas Copco, Etex, Telenet en Securitas. Dat betekende telkens hetzelfde: begrijpen wat de business wil, vertalen naar wat technisch kan, en zorgen dat iedereen dezelfde kant op kijkt.',
+            'p2' => 'Mijn sterkte zit niet in het luidst zijn aan tafel. De touwtjes houd ik in handen, het team krijgt ruimte, en waar het moet luister ik en stuur ik bij. Duidelijkheid vind ik belangrijk: heldere scope, heldere afspraken, en vroeg benoemen wat niet haalbaar is.',
+            'p3' => 'De volgende stap die ik wil zetten, is meer eigenaarschap: dichter bij de uitvoering en verdere ontwikkeling van digitale projecten, en mensen helpen groeien in hun rol.',
+        ],
+        'projects' => [
+            'title' => 'Projecten die me vormden',
+            'intro' => 'Alle projecten hieronder deed ik via agencies, voor hun klanten.',
+            'items' => [
+                ['Telenet', 'Drupal-contentplatform', 'Bouw van een contentplatform en mee vormgeven aan de eerste versie van Streams.'],
+                ['Daikin', 'Marketing automation in Salesforce', 'Veel flows in Pardot, bijgestuurd op open- en kliktracking, A/B-tests en herschreven copy.'],
+                ['Atlas Copco', 'Customer journeys', 'Klantreizen over kanalen heen in kaart gebracht en vertaald naar concrete requirements.'],
+                ['Bridgestone', 'Transformation platforms', 'Digitale platformen voor de transformatie van het merk, afgestemd tussen business, IT en marketing.'],
+            ],
+            'more' => '… en meer op LinkedIn',
+        ],
+        'beyond' => [
+            'eyebrow' => 'Naast mijn werk',
+            'title'   => 'Muziek, community en zelf bouwen',
+            'p1_html' => "Sinds mijn 18 organiseer ik events. Vandaag run ik drie platenlabels en het online muziekmagazine <a class='text-link' href='https://www.tanzgemeinschaft.com' target='_blank' rel='noopener'>Tanzgemeinschaft</a>, waarvoor ik ook zelf tools en WordPress-plugins bouw. Het houdt me scherp in wat ik ook in mijn werk doe: publiek opbouwen, content plannen en internationaal samenwerken. Daarnaast kook en pluk ik graag met de seizoenen mee, en schrijf ik op wat werkt.",
+            'p2'      => 'Benieuwd naar de muziek? Luister naar de playlists:',
+            'refs' => [
+                ['Podcast',  'The System', 'Voor wie een onafhankelijk elektronisch label runt. Eén probleem, één framework, één aflevering.', 'spotify', 'Luister op Spotify'],
+                ['Playbook', 'The Independent Label Playbook', 'Tien frameworks uit de podcast op papier, met vijf werkbladen en een releasekalender van 57 dagen die zichzelf dateert.', 'playbook', 'Bekijk op Gumroad'],
+                ['Ebook',    'Wild Liqueurs', 'Twaalf recepten over vier seizoenen, van vlierbes tot tamme kastanje, gemaakt met wat je buiten vindt.', 'wild_liqueurs', 'Bekijk op Gumroad'],
+            ],
+        ],
+    ],
+
+    'contact' => [
+        'title'       => 'Contact | Claudio Capodifoglia',
+        'description' => 'Over een digitaal project, een cursus voor je team of AI in je organisatie: stuur me een bericht.',
+        'eyebrow'     => 'Contact',
+        'h1'          => 'Zin om eens van gedachten te wisselen?',
+        'lead'        => 'Over een digitaal project, een cursus voor je team of hoe je AI zinvol inzet in je organisatie. Stuur me een bericht, dan neem ik zo snel mogelijk contact op.',
+        'region'      => 'Regio Antwerpen',
+        'subject'     => 'Bericht via de website',
+        'ok'          => 'Bedankt voor je bericht. Zo snel mogelijk neem ik contact met je op.',
+        'fields' => [
+            'name' => 'Naam', 'org' => 'Organisatie', 'email' => 'E-mailadres', 'phone' => 'Telefoon',
+            'phone_optional' => 'Telefoon (optioneel)', 'topic' => 'Onderwerp', 'topic_label' => 'Waarover gaat het?',
+            'message' => 'Bericht', 'message_label' => 'Je bericht',
+        ],
+        'topics' => ['Een digitaal project', 'Een cursus voor mijn team', 'AI in mijn organisatie', 'Iets anders'],
+        'button' => 'Verstuur je bericht',
+    ],
+
+    'courses' => [
+        'title'       => 'Cursussen voor teams | Claudio Capodifoglia',
+        'description' => 'Hands-on cursussen om AI praktisch in te zetten, op maat van je team. Bij jullie op locatie of online.',
+        'eyebrow'     => 'Cursussen voor teams',
+        'h1'          => 'AI praktisch leren inzetten, op maat van je team.',
+        'lead'        => 'Geen theorie over wat AI ooit zal kunnen, wel concrete vaardigheden die je team de dag erna gebruikt. Elke cursus wordt afgestemd op jullie organisatie, gaat door bij jullie op locatie of online, en gebruikt voorbeelden uit jullie eigen werk.',
+        'offer'       => 'Het aanbod',
+        'badge'       => 'Beschikbaar',
+        'course_title' => 'Claude Design voor beginners',
+        'course_body' => 'Voor marketing-, communicatie- en projectteams die zelf sneller visuals willen maken: affiches, social posts en eenvoudige ontwerpen, zonder telkens te wachten op een designer.',
+        'format_label' => 'Formaat:',
+        'format'      => '3 uur · max. 10 deelnemers · bij jullie of online',
+        'price_label' => 'Prijs:',
+        'price'       => 'op aanvraag',
+        'learn_title' => 'Wat je leert',
+        'learn' => [
+            'Je eerste ontwerp in tien minuten',
+            'Een goede prompt schrijven met de CRAFTER-methode',
+            'Een mini brand guide: logo, kleuren en lettertypes',
+            'Bijsturen als een art director',
+            'Eigen project: van affiche naar social post',
+            'Delen en nalezen met je team',
+        ],
+        'request_title' => 'Een cursus aanvragen',
+        'request_lead'  => 'Vertel kort wie je team is en wat jullie willen bereiken. Zo snel mogelijk neem ik contact op om de inhoud, timing en prijs af te stemmen.',
+        'subject'     => 'Cursusaanvraag',
+        'ok'          => 'Bedankt voor je aanvraag. Zo snel mogelijk neem ik contact met je op.',
+        'fields' => [
+            'name' => 'Naam', 'org' => 'Organisatie', 'email' => 'E-mailadres', 'count' => 'Aantal deelnemers',
+            'course' => 'Cursus', 'goal' => 'Wat willen jullie bereiken', 'goal_label' => 'Wat willen jullie bereiken?',
+        ],
+        'options' => ['Claude Design voor beginners', 'Iets op maat, ik licht het toe'],
+        'button' => 'Vraag een cursus aan',
+    ],
+
+    'cookies' => [
+        'title'       => 'Cookiebeleid | Claudio Capodifoglia',
+        'description' => 'Welke cookies deze website gebruikt, waarvoor en hoe je je toestemming aanpast.',
+        'eyebrow'     => 'Cookiebeleid',
+        'h1'          => 'Cookies op deze website.',
+        'lead'        => 'Hieronder zie je welke cookies deze website gebruikt en waarvoor. Je kunt je keuze op elk moment aanpassen of intrekken.',
+    ],
+];

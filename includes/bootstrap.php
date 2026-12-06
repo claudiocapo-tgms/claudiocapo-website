@@ -4,6 +4,45 @@ declare(strict_types=1);
 session_start();
 $config = require __DIR__ . '/config.php';
 
+// Taal: de pagina zet $lang ('en' of 'nl') voor ze de bootstrap laadt. Standaard Engels.
+$lang = (isset($lang) && $lang === 'nl') ? 'nl' : 'en';
+$T = require __DIR__ . '/lang/' . $lang . '.php';
+
+/** Zoekt een vertaling op via een sleutel als 'home.hero.title'. */
+function t_raw(string $key): mixed
+{
+    global $T;
+    $value = $T;
+    foreach (explode('.', $key) as $part) {
+        if (!is_array($value) || !array_key_exists($part, $value)) {
+            return '[' . $key . ']';
+        }
+        $value = $value[$part];
+    }
+    return $value;
+}
+/** Vertaling als veilige tekst (HTML-escaped). */
+function t(string $key): string { return e((string) t_raw($key)); }
+/** Vertaling als platte tekst (voor gebruik met e() of in mails). */
+function tp(string $key): string { return (string) t_raw($key); }
+/** Vertaling die zelf vertrouwde HTML bevat (alleen eigen tekst, nooit gebruikersinvoer). */
+function th(string $key): string { return (string) t_raw($key); }
+/** Vertaling als lijst. */
+function ta(string $key): array { $v = t_raw($key); return is_array($v) ? $v : []; }
+
+/** Alle pagina's met hun adres per taal. Een pagina zonder 'en' bestaat alleen in het Nederlands. */
+const ROUTES = [
+    'home'    => ['en' => '/',            'nl' => '/nl/'],
+    'about'   => ['en' => '/about.php',   'nl' => '/nl/over-mij.php'],
+    'contact' => ['en' => '/contact.php', 'nl' => '/nl/contact.php'],
+    'courses' => ['nl' => '/nl/cursussen.php'],
+    'cookies' => ['en' => '/cookies.php', 'nl' => '/nl/cookies.php'],
+];
+function route(string $page, string $lang): ?string
+{
+    return ROUTES[$page][$lang] ?? null;
+}
+
 function e(?string $value): string
 {
     return htmlspecialchars((string) $value, ENT_QUOTES | ENT_HTML5, 'UTF-8');
@@ -36,7 +75,7 @@ function handle_form(array $fields, string $subjectPrefix, array $config): array
         return $result;
     }
     if (!hash_equals(csrf_token(), (string) ($_POST['csrf'] ?? ''))) {
-        $result['errors'][] = 'Je sessie is verlopen. Laad de pagina opnieuw en probeer nog eens.';
+        $result['errors'][] = tp('form.session');
         return $result;
     }
 
@@ -47,17 +86,17 @@ function handle_form(array $fields, string $subjectPrefix, array $config): array
         $result['old'][$name] = $value;
 
         if (($def['required'] ?? false) && $value === '') {
-            $result['errors'][] = $def['label'] . ' is verplicht.';
+            $result['errors'][] = str_replace('{label}', $def['label'], tp('form.required'));
             continue;
         }
         if ($value !== '' && ($def['type'] ?? '') === 'email' && !filter_var($value, FILTER_VALIDATE_EMAIL)) {
-            $result['errors'][] = 'Vul een geldig e-mailadres in.';
+            $result['errors'][] = tp('form.email');
         }
         if ($value !== '' && isset($def['options']) && !in_array($value, $def['options'], true)) {
-            $result['errors'][] = 'Kies een geldige optie bij ' . strtolower($def['label']) . '.';
+            $result['errors'][] = str_replace('{label}', mb_strtolower($def['label']), tp('form.option'));
         }
         if (mb_strlen($value) > 5000) {
-            $result['errors'][] = $def['label'] . ' is te lang.';
+            $result['errors'][] = str_replace('{label}', $def['label'], tp('form.toolong'));
         }
         $lines[] = $def['label'] . ': ' . $value;
     }
@@ -66,8 +105,8 @@ function handle_form(array $fields, string $subjectPrefix, array $config): array
     }
 
     $replyTo = $result['old']['email'] ?? '';
-    $name    = $result['old']['naam'] ?? 'Onbekend';
-    $subject = '=?UTF-8?B?' . base64_encode($subjectPrefix . ' van ' . $name) . '?=';
+    $name    = $result['old']['naam'] ?? tp('form.unknown');
+    $subject = '=?UTF-8?B?' . base64_encode($subjectPrefix . tp('form.subject_from') . $name) . '?=';
     $headers = [
         'From: ' . $config['site_name'] . ' <' . $config['email_from'] . '>',
         'Content-Type: text/plain; charset=UTF-8',
@@ -81,7 +120,7 @@ function handle_form(array $fields, string $subjectPrefix, array $config): array
         $result['sent'] = true;
         $result['old'] = [];
     } else {
-        $result['errors'][] = 'Je bericht kon niet verstuurd worden. Mail me rechtstreeks op ' . $config['email_to'] . '.';
+        $result['errors'][] = str_replace('{email}', $config['email_to'], tp('form.mailfail'));
     }
     return $result;
 }
@@ -104,5 +143,5 @@ function form_guard(): void
 {
     echo '<input type="hidden" name="csrf" value="' . e(csrf_token()) . '">';
     echo '<input type="hidden" name="ts" value="' . time() . '">';
-    echo '<div class="hp" aria-hidden="true"><label for="website">Laat dit veld leeg</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>';
+    echo '<div class="hp" aria-hidden="true"><label for="website">' . t('form.honeypot') . '</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>';
 }

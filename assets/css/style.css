@@ -212,3 +212,10 @@ html { scroll-padding-top: 96px; }
 
 .text-link { white-space: nowrap; color: inherit; font-weight: 600; text-decoration: underline; text-decoration-color: var(--coral-light); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .text-link:hover { color: var(--card); }
+
+/* Taalwisselaar */
+.lang-switch { display: inline-flex; align-items: center; gap: 2px; margin-left: 8px; padding: 3px; border: 1.5px solid var(--line); border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: .04em; }
+.lang-switch > * { padding: 4px 10px; border-radius: 999px; line-height: 1; }
+.lang-switch span[aria-current] { background: var(--ink); color: var(--paper); }
+.lang-switch a { color: var(--ink); }
+.lang-switch a:hover { color: var(--accent); }
