@@ -13,5 +13,17 @@ return [
         'Under The Trees'          => 'https://open.spotify.com/playlist/2JBt1phquNs5mqd6o4E31z',
         'Warn The Neighbours'      => 'https://open.spotify.com/playlist/3D3vcFfWa05TlLHHu25nR3',
     ],
+    'company'       => [
+        'name'          => 'Claudio Capo CommV',
+        'street'        => 'Dijlestraat 19',
+        'city'          => '2060 Antwerpen',
+        'country_nl'    => 'België',
+        'country_en'    => 'Belgium',
+        'vat'           => 'BE 0830.857.854',
+        'rpr_nl'        => 'RPR Antwerpen, afdeling Antwerpen',
+        'rpr_en'        => 'RLE Antwerp, Antwerp division',
+        'phone'         => '+32499414378',
+        'phone_display' => '+32 499 41 43 78',
+    ],
     'wild_liqueurs' => 'https://claudiocapo.gumroad.com/l/wild-liqueurs',
 ];

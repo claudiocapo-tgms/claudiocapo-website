@@ -21,6 +21,9 @@ return [
         'cta_btn'   => 'Send a message',
         'linkedin'  => 'LinkedIn',
         'cookies'   => 'Cookie policy',
+        'legal'     => 'Legal information',
+        'privacy'   => 'Privacy',
+        'vat'       => 'VAT',
     ],
 
     'form' => [
@@ -147,5 +150,34 @@ return [
         'eyebrow'     => 'Cookie policy',
         'h1'          => 'Cookies on this website.',
         'lead'        => 'Below you can see which cookies this website uses and what for. You can change or withdraw your choice at any time.',
+    ],
+    'legal' => [
+        'title'       => 'Legal information | Claudio Capodifoglia',
+        'description' => 'Legal details of Claudio Capo CommV, the company behind this website.',
+        'eyebrow'     => 'Legal information',
+        'h1'          => 'Who is behind this website.',
+        'company'     => 'Company',
+        'labels'      => ['name' => 'Name and legal form', 'address' => 'Registered office', 'vat' => 'Company and VAT number', 'rpr' => 'Register of legal entities', 'email' => 'Email', 'phone' => 'Phone'],
+        'sections'    => [
+            ['Use of this website', '<p>The information on this website has been put together with care, but it is general and may be incomplete or out of date. It is not advice. Claudio Capo CommV is not liable for any damage resulting from the use of this website or of websites it links to.</p>'],
+            ['Intellectual property', '<p>Texts, photos, design and course material on this website belong to Claudio Capo CommV unless stated otherwise. You may not reuse them without prior written permission.</p>'],
+            ['Courses and quotes', '<p>Course prices are on request. A course is only confirmed after written agreement to the quote.</p>'],
+            ['Applicable law', '<p>Belgian law applies to this website and to any disputes arising from it. Only the courts of the judicial district of Antwerp have jurisdiction.</p>'],
+        ],
+    ],
+    'privacy' => [
+        'title'       => 'Privacy statement | Claudio Capodifoglia',
+        'description' => 'How Claudio Capo CommV handles the personal data you share through this website.',
+        'eyebrow'     => 'Privacy',
+        'h1'          => 'What happens to your data.',
+        'lead'        => 'Last updated on 7 December 2026.',
+        'sections'    => [
+            ['Who is responsible', '<p>Claudio Capo CommV, Dijlestraat 19, 2060 Antwerp, Belgium, company number BE 0830.857.854, is responsible for processing your personal data. Questions can be sent to <a href="mailto:me@claudiocapo.be">me@claudiocapo.be</a>.</p>'],
+            ['Which data', '<p>When you fill in the contact form, I process the data you enter yourself: name, organisation, email address, phone number (optional) and your message. The website also collects technical and statistical data through cookies, only with your consent. See the <a href="/cookies.php">cookie policy</a>.</p>'],
+            ['What for', '<p>I use your data to answer your question, prepare a quote and organise a course. This is based on the steps you ask for before entering into an agreement, or on my legitimate interest in replying to your message. I will not send you newsletters or advertising without your explicit consent.</p>'],
+            ['Who I share it with', '<p>I do not sell your data. It only passes through service providers needed to run the website: hosting and email (Maxer), cookie consent management (Cookiebot) and, with your consent, statistics through Google Tag Manager.</p>'],
+            ['How long', '<p>I keep messages and requests for up to two years after our last contact. If you become a client, invoices and the data on them are kept for as long as accounting law requires.</p>'],
+            ['Your rights', '<p>You can always access, correct or delete your data, restrict or object to its processing, and request it in a portable format. Just send an email to <a href="mailto:me@claudiocapo.be">me@claudiocapo.be</a>. If you are not satisfied with how I handle your data, you can lodge a complaint with the Belgian <a href="https://www.dataprotectionauthority.be">Data Protection Authority</a>.</p>'],
+        ],
     ],
 ];

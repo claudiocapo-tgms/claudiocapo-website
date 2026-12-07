@@ -14,7 +14,11 @@
       </div>
     </div>
     <?php endif; ?>
-    <p class="legal">&copy; <?= date('Y') ?> <?= e($config['site_name']) ?> &middot; <a href="<?= e(route('cookies', $lang)) ?>"><?= t('footer.cookies') ?></a></p>
+    <?php $co = $config['company']; ?>
+    <div class="legal">
+      <p><?= e($co['name']) ?> &middot; <?= e($co['street']) ?>, <?= e($co['city']) ?> &middot; <?= t('footer.vat') ?> <?= e($co['vat']) ?> &middot; <?= e($co['rpr_' . $lang]) ?></p>
+      <p>&copy; <?= date('Y') ?> <?= e($config['site_name']) ?> &middot; <a href="<?= e(route('legal', $lang)) ?>"><?= t('footer.legal') ?></a> &middot; <a href="<?= e(route('privacy', $lang)) ?>"><?= t('footer.privacy') ?></a> &middot; <a href="<?= e(route('cookies', $lang)) ?>"><?= t('footer.cookies') ?></a></p>
+    </div>
   </div>
 </footer>
 <script src="/assets/js/main.js?v=<?= filemtime(__DIR__ . '/../assets/js/main.js') ?>" defer></script>

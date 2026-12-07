@@ -21,6 +21,9 @@ return [
         'cta_btn'   => 'Stuur een bericht',
         'linkedin'  => 'LinkedIn',
         'cookies'   => 'Cookiebeleid',
+        'legal'     => 'Juridische info',
+        'privacy'   => 'Privacy',
+        'vat'       => 'Btw',
     ],
 
     'form' => [
@@ -182,5 +185,34 @@ return [
         'eyebrow'     => 'Cookiebeleid',
         'h1'          => 'Cookies op deze website.',
         'lead'        => 'Hieronder zie je welke cookies deze website gebruikt en waarvoor. Je kunt je keuze op elk moment aanpassen of intrekken.',
+    ],
+    'legal' => [
+        'title'       => 'Juridische info | Claudio Capodifoglia',
+        'description' => 'Wettelijke gegevens van Claudio Capo CommV, de onderneming achter deze website.',
+        'eyebrow'     => 'Juridische info',
+        'h1'          => 'Wie zit er achter deze website.',
+        'company'     => 'Onderneming',
+        'labels'      => ['name' => 'Naam en rechtsvorm', 'address' => 'Maatschappelijke zetel', 'vat' => 'Ondernemingsnummer en btw', 'rpr' => 'Rechtspersonenregister', 'email' => 'E-mail', 'phone' => 'Telefoon'],
+        'sections'    => [
+            ['Gebruik van deze website', '<p>De informatie op deze website is met zorg samengesteld, maar is algemeen en kan onvolledig of verouderd zijn. Ze is geen advies. Claudio Capo CommV is niet aansprakelijk voor schade die voortvloeit uit het gebruik van deze website of van websites waarnaar gelinkt wordt.</p>'],
+            ['Intellectuele eigendom', '<p>Teksten, foto’s, vormgeving en cursusmateriaal op deze website zijn eigendom van Claudio Capo CommV, tenzij anders vermeld. Je mag ze niet overnemen zonder voorafgaande schriftelijke toestemming.</p>'],
+            ['Cursussen en offertes', '<p>Prijzen voor cursussen zijn op aanvraag. Een cursus is pas bevestigd na een schriftelijk akkoord op de offerte.</p>'],
+            ['Toepasselijk recht', '<p>Op deze website en op alle geschillen die eruit voortvloeien is het Belgisch recht van toepassing. Enkel de rechtbanken van het gerechtelijk arrondissement Antwerpen zijn bevoegd.</p>'],
+        ],
+    ],
+    'privacy' => [
+        'title'       => 'Privacyverklaring | Claudio Capodifoglia',
+        'description' => 'Hoe Claudio Capo CommV omgaat met de persoonsgegevens die je via deze website deelt.',
+        'eyebrow'     => 'Privacy',
+        'h1'          => 'Wat er met je gegevens gebeurt.',
+        'lead'        => 'Laatst bijgewerkt op 7 december 2026.',
+        'sections'    => [
+            ['Wie is verantwoordelijk', '<p>Claudio Capo CommV, Dijlestraat 19, 2060 Antwerpen, ondernemingsnummer BE 0830.857.854, is verantwoordelijk voor de verwerking van je persoonsgegevens. Vragen stel je via <a href="mailto:me@claudiocapo.be">me@claudiocapo.be</a>.</p>'],
+            ['Welke gegevens', '<p>Wanneer je het contactformulier of het aanvraagformulier voor een cursus invult, verwerk ik de gegevens die je zelf invult: naam, organisatie, e-mailadres, telefoonnummer (optioneel), aantal deelnemers en je bericht. Daarnaast verzamelt de website technische en statistische gegevens via cookies, enkel met je toestemming. Zie daarvoor het <a href="/nl/cookies.php">cookiebeleid</a>.</p>'],
+            ['Waarvoor', '<p>Ik gebruik je gegevens om je vraag te beantwoorden, een offerte op te maken en een cursus te organiseren. Dat gebeurt op basis van de stappen die je zelf vraagt vóór een overeenkomst, of op basis van mijn gerechtvaardigd belang om op je bericht te reageren. Ik stuur je geen nieuwsbrief of reclame zonder je uitdrukkelijke toestemming.</p>'],
+            ['Met wie ik ze deel', '<p>Ik verkoop je gegevens niet. Ze passeren enkel bij dienstverleners die nodig zijn om de website te laten werken: de hosting en e-mail (Maxer), het toestemmingsbeheer voor cookies (Cookiebot) en, na je toestemming, statistieken via Google Tag Manager.</p>'],
+            ['Hoe lang', '<p>Berichten en aanvragen bewaar ik tot twee jaar na ons laatste contact. Word je klant, dan bewaar ik facturen en de gegevens daarop zo lang als de boekhoudwetgeving vereist.</p>'],
+            ['Je rechten', '<p>Je kunt je gegevens altijd inkijken, laten verbeteren of laten wissen, de verwerking laten beperken, je verzetten tegen de verwerking en je gegevens opvragen in een overdraagbaar formaat. Stuur daarvoor een mail naar <a href="mailto:me@claudiocapo.be">me@claudiocapo.be</a>. Ben je niet tevreden over hoe ik met je gegevens omga, dan kun je een klacht indienen bij de <a href="https://www.gegevensbeschermingsautoriteit.be">Gegevensbeschermingsautoriteit</a>.</p>'],
+        ],
     ],
 ];

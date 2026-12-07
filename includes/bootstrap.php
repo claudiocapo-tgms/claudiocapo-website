@@ -37,6 +37,8 @@ const ROUTES = [
     'contact' => ['en' => '/contact.php', 'nl' => '/nl/contact.php'],
     'courses' => ['nl' => '/nl/cursussen.php'],
     'cookies' => ['en' => '/cookies.php', 'nl' => '/nl/cookies.php'],
+    'legal'   => ['en' => '/legal.php',   'nl' => '/nl/juridische-info.php'],
+    'privacy' => ['en' => '/privacy.php', 'nl' => '/nl/privacy.php'],
 ];
 function route(string $page, string $lang): ?string
 {

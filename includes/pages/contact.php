@@ -24,6 +24,7 @@ require __DIR__ . '/../header.php';
     <p class="lead"><?= t('contact.lead') ?></p>
     <div class="contact-lines">
       <a href="mailto:<?= e($config['email_to']) ?>"><?= e($config['email_to']) ?></a>
+      <a href="tel:<?= e($config['company']['phone']) ?>"><?= e($config['company']['phone_display']) ?></a>
       <a href="<?= e($config['linkedin']) ?>">LinkedIn</a>
       <p class="small"><?= t('contact.region') ?></p>
     </div>
