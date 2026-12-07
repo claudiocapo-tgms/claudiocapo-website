@@ -45,6 +45,25 @@ require __DIR__ . '/../header.php';
       </div>
       <img class="course-art" src="/assets/img/cursus-claude-design.png" alt="" width="548" height="740" loading="lazy">
     </article>
+    <article class="card card-lg card-on-card course">
+      <div class="course-body">
+      <div class="course-main">
+        <span class="badge"><?= t('courses.badge') ?></span>
+        <h3 style="font-size: 32px"><?= t('courses.skills.title') ?></h3>
+        <p class="body"><?= t('courses.skills.body') ?></p>
+        <p class="small"><strong style="color: var(--ink)"><?= t('courses.format_label') ?></strong> <?= t('courses.skills.format') ?></p>
+        <p class="small"><strong style="color: var(--ink)"><?= t('courses.skills.needs_label') ?></strong> <?= t('courses.skills.needs') ?></p>
+        <p class="small"><strong style="color: var(--ink)"><?= t('courses.price_label') ?></strong> <?= t('courses.price') ?></p>
+      </div>
+      <div class="course-side">
+        <p class="eyebrow"><?= t('courses.learn_title') ?></p>
+        <ul>
+          <?php foreach (ta('courses.skills.learn') as $item): ?><li><?= e($item) ?></li><?php endforeach; ?>
+        </ul>
+      </div>
+      </div>
+      <img class="course-art" src="/assets/img/cursus-skills.png" alt="" width="548" height="740" loading="lazy">
+    </article>
     <!-- Volgende cursus: kopieer het article-blok hierboven en zet de badge op "In voorbereiding" (class="badge badge-muted"). -->
   </div>
 </section>
