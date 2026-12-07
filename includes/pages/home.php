@@ -69,7 +69,7 @@ $clients = ['Daikin', 'Bridgestone', 'Atlas Copco', 'TotalEnergies', 'Etex', 'Te
 <section class="band-navy" id="expect">
   <div class="container section stack-lg">
     <h2 class="section-title"><?= t('home.expect.title') ?></h2>
-    <div class="grid grid-4">
+    <div class="grid grid-4 card-slider">
       <?php foreach (ta('home.expect.items') as $i => [$kop, $tekst]): ?>
         <div class="card card-navy">
           <p class="num"><?= sprintf('%02d', $i + 1) ?></p>

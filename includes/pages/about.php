@@ -28,7 +28,7 @@ require __DIR__ . '/../header.php';
 <section class="container section stack-lg">
   <h2 class="section-title"><?= t('about.projects.title') ?></h2>
   <p class="body" style="max-width: 720px"><?= t('about.projects.intro') ?></p>
-  <div class="grid grid-4">
+  <div class="grid grid-4 card-slider">
     <?php foreach (ta('about.projects.items') as [$klant, $kop, $tekst]): ?>
       <article class="card">
         <p class="eyebrow"><?= e($klant) ?></p>

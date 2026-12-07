@@ -45,6 +45,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="/assets/css/style.css?v=<?= filemtime(__DIR__ . '/../assets/css/style.css') ?>">
 </head>
 <body>
@@ -55,6 +56,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <header class="site-header">
   <div class="container">
     <a class="brand" href="<?= e($home) ?>"><img class="brand-mark" src="/favicon.svg" alt="" width="32" height="32"><span><?= e($config['site_name']) ?></span></a>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span class="nav-toggle-bar" aria-hidden="true"></span></button>
+    <div class="site-menu" id="site-menu">
     <nav class="nav" aria-label="<?= t('menu_label') ?>">
       <?php foreach ($nav as $key => [$label, $href]): ?>
         <a href="<?= e($href) ?>"<?= $key === $page ? ' aria-current="page"' : '' ?>><?= e($label) ?></a>
@@ -69,6 +72,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <?php endif; ?>
       <?php endforeach; ?>
     </span>
+    </div>
   </div>
 </header>
 <main>
